@@ -1,0 +1,75 @@
+name: spiritual_insights
+description: A beautiful spiritual guidance app with AI assistant, Jap Mala counter, and family devotion tracking.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase
+  firebase_core: ^2.19.0
+  firebase_auth: ^4.10.0
+  cloud_firestore: ^4.10.0
+  # firebase_storage: ^11.2.0  # Disabled - web SDK incompatibility
+  # firebase_messaging: ^14.5.0  # Disabled - web SDK incompatibility
+  
+  # State Management
+  provider: ^6.1.0
+  
+  # Audio/Video
+  just_audio: ^0.9.36
+  video_player: ^2.8.1
+  
+  # Notifications & Alarms
+  # flutter_local_notifications: ^17.0.0
+  
+  # UI Components
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.9
+  cupertino_icons: ^1.0.6
+  smooth_page_indicator: ^1.0.1
+  flutter_spinkit: ^5.2.0
+  lottie: ^2.7.0
+  
+  # Networking & AI
+  http: ^1.1.0
+  google_generative_ai: ^0.4.6
+  
+  # Database & Local Storage
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+  intl: ^0.19.0
+  timezone: ^0.9.2
+  
+  # Haptics & Sensors
+  # vibration: ^1.8.4
+  
+  # Utilities
+  uuid: ^4.0.0
+  cached_network_image: ^3.3.0
+  gap: ^3.0.1
+  google_sign_in: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/audio/
+    - assets/lottie/
+    - assets/lottie/
+    - assets/audio/
+    - assets/books/
